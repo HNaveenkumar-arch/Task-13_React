@@ -1,0 +1,78 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: black;
+  color: aliceblue;
+}
+.card{
+  width: 300px;
+  height: 23px;
+  border: 2px solid rgb(118, 181, 253);
+  padding: 10px;
+  text-decoration: none;
+  margin: 5px ;
+  text-align: center;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.card1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.ul-head{
+  -webkit-text-stroke: 2px rgba(51, 228, 228, 0.616);
+  text-transform: uppercase;
+  font-size: 30px;
+  letter-spacing: 4px;
+  display: flex;
+  justify-content: center;
+}
+.card:hover{
+  transform: scale(1.05);
+  transform: translateX(10px);
+  background-color: rgba(53, 231, 231, 0.979);
+  color:black;
+  box-shadow: 0 0 15px aqua;
+  
+}
+a{
+  display: block;
+  color: antiquewhite;
+  text-decoration: none;
+   color: inherit;
+}
+.ud-head{
+  width: 300px;
+  height: 340px;
+  border: 4px solid aqua;
+  padding: 20px;
+  border-radius: 30px;
+  font-size: 17px;
+  transition: all 0.3s ease;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 90px;
+  padding: 20px;
+  cursor: pointer;
+}
+.ud-head:hover{
+  transform: translatex(30px);
+  box-shadow: 0 0 30px aqua;
+  color: aqua;
+}
+.head4{
+  -webkit-text-stroke: 2px rgb(89, 235, 240);
+  letter-spacing: 3px;
+  font-size: 30px;
+  text-shadow: 2px 2px 5px aqua;
+}
